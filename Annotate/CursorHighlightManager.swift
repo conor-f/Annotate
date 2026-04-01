@@ -190,12 +190,12 @@ class CursorHighlightManager: @unchecked Sendable {
 
     // MARK: - Computed State
 
-    var isActive: Bool { clickEffectsEnabled }
+    var isActive: Bool { clickEffectsEnabled && hasAnyActiveOverlay() }
 
     var shouldShowRing: Bool { isActive && isMouseDown }
 
     var shouldShowCursorHighlight: Bool {
-        cursorHighlightEnabled && !isMouseDown
+        cursorHighlightEnabled && !isMouseDown && hasAnyActiveOverlay()
     }
 
     var hasActiveAnimation: Bool {
