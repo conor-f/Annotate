@@ -78,16 +78,24 @@ Sometimes you need to emphasize a part of your screen or share ideas visually, a
    git clone https://github.com/epilande/Annotate
    ```
 
-2. **Open the Project in Xcode:**
+2. **Install XcodeGen and Generate Project:**
+
+   ```sh
+   brew install xcodegen
+   xcodegen generate
+   ```
+
+3. **Open the Project in Xcode:**
 
    ```sh
    cd Annotate
    open Annotate.xcodeproj
    ```
 
-3. **Build and Run:**
+4. **Build and Run:**
    - Ensure you have the latest version of Xcode installed.
    - Select your target macOS version, then build and run the project in Xcode.
+
 
 ## 🚀 Quick Start
 
